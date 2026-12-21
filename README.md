@@ -20,14 +20,17 @@ End-to-End 자율주행 에이전트 **TransFuser++** 가 같은 구간에서 �
 
 ---
 
-### 🧠 [Reality View 축소 재현 — 카메라 4대 영상을 위에서 본 장면으로](https://github.com/note201545/reality-view-bev)
+### 🧠 [Reality View 축소 재현 — 카메라 4대로 그리는 위에서 본 주행 화면](https://github.com/note201545/reality-view-bev)
 > 개인 · 2026.11 – 2026.12 · [데이터·모델 (Hugging Face)](https://huggingface.co/kcy15)
 
-IPM(역원근 변환)은 솟은 물체를 길게 늘어뜨리기 때문에, 카메라 4대를 함께 보고 BEV 지도를 그리는 **VED(변분 인코더-디코더)** 를 **PyTorch** 로 만들었습니다.
-공개 데이터셋 **Cam2BEV** 로 결정적 모델·IPM과 같은 조건에서 비교했고, **CARLA** Town10HD에서 직접 수집한 데이터로 확장했습니다.
+<img src="assets/reality-view.jpg" width="720" alt="CARLA 주행 화면과 모델이 그린 블록 화면 비교">
 
-- CARLA 확장에서 **IPM + U-Net 구조(ipm_ved)** 로 바꾸자, 데이터 1만 장만으로 5만 장 모델보다 mIoU **+0.16**
-- 불확실성(상호정보량)으로 오류 픽셀을 찾는 AUROC를 β 조절로 0.51 → **0.74** 까지 개선
+IPM(역원근 변환)은 높이가 있는 물체를 길게 늘어뜨리기 때문에, 카메라 4대를 함께 보고 BEV 지도를 추론하는 **VED(변분 인코더-디코더)** 를 **PyTorch** 로 만들고 블록 화면으로 렌더링했습니다.
+공개 데이터셋 **Cam2BEV** 로 IPM·결정적 모델과 비교한 뒤, Ubuntu 노트북의 **CARLA** 에서 5만 장을 직접 수집해 확장했습니다.
+
+- 학습 모델이 IPM보다 정확: mIoU **0.47 → 0.62**
+- Cam2BEV 모델은 CARLA에서 0.205로 급락 → 직접 수집 데이터와 **IPM + U-Net 구조(ipm_ved)** 로 **0.775**
+- 데이터 5배보다 구조 변경의 효과가 더 컸음 (1만 장 ipm_ved가 5만 장 모델보다 +0.16)
 
 ---
 
