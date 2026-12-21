@@ -1,11 +1,11 @@
-## 안녕하세요, 김철영입니다 👋
+## 안녕하세요, 김철영입니다
 
-자율주행 시뮬레이션, 실시간 백엔드, 딥러닝 모델을 설계부터 실험·발표까지 혼자 완성해 온 신입 소프트웨어 엔지니어입니다.
+자율주행 시뮬레이션, 실시간 백엔드, 딥러닝 모델을 설계부터 실험·발표까지 완성해 온 신입 소프트웨어 엔지니어입니다.
 
 ---
 
-### 🚗 [크라우드 소싱 기반 자율주행 커스터마이징 플랫폼](https://github.com/note201545/cits-autonomous-driving-platform)
-> 1인 · 2026 · 🏆 캡스톤디자인 경진대회 포스터 발표 부문 **장려상**
+### [크라우드 소싱 기반 자율주행 커스터마이징 플랫폼](https://github.com/note201545/cits-autonomous-driving-platform)
+> 캡스톤디자인 경진대회 포스터 발표 부문 **장려상**
 
 <img src="assets/cits-platform.jpg" width="720" alt="웹 관제 대시보드와 CARLA 차량 실시간 연동 화면">
 
@@ -20,8 +20,8 @@ End-to-End 자율주행 에이전트 **TransFuser++** 가 같은 구간에서 �
 
 ---
 
-### 🧠 [Reality View 축소 재현 — 카메라 4대로 그리는 위에서 본 주행 화면](https://github.com/note201545/reality-view-bev)
-> 개인 · 2026.11 – 2026.12 · [데이터·모델 (Hugging Face)](https://huggingface.co/kcy15)
+### [Reality View 축소 재현 — 카메라 4대로 그리는 위에서 본 주행 화면](https://github.com/note201545/reality-view-bev)
+> [데이터·모델 (Hugging Face)](https://huggingface.co/kcy15)
 
 <img src="assets/reality-view.jpg" width="720" alt="CARLA 주행 화면과 모델이 그린 블록 화면 비교">
 
@@ -34,7 +34,7 @@ IPM(역원근 변환)은 높이가 있는 물체를 길게 늘어뜨리기 때�
 
 ---
 
-### 📫 연락
+### 연락
 
-- 📞 010-6775-4764
-- 🤗 Hugging Face: [huggingface.co/kcy15](https://huggingface.co/kcy15)
+- 전화: 010-6775-4764
+- Hugging Face: [huggingface.co/kcy15](https://huggingface.co/kcy15)
