@@ -36,5 +36,6 @@ IPM(역원근 변환)은 높이가 있는 물체를 길게 늘어뜨리기 때�
 
 ### 연락
 
+- 포트폴리오: [note201545.github.io](https://note201545.github.io)
 - 전화: 010-6775-4764
 - Hugging Face: [huggingface.co/kcy15](https://huggingface.co/kcy15)
